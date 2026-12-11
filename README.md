@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0088-merge-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/kavzzz65007-bot/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0088-merge-sorted-array) |
 ## Sorting
 |  |
@@ -25,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0145-binary-tree-postorder-traversal](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 ## Tree
 |  |
@@ -70,4 +73,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0020-valid-parentheses) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
