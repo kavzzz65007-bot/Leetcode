@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0643-maximum-average-subarray-i](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [1480-running-sum-of-1d-array](https://github.com/kavzzz65007-bot/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0001-two-sum) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## Linked List
 |  |
 | ------- |
