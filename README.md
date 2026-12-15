@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0389-find-the-difference](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0389-find-the-difference) |
 ## Stack
 |  |
 | ------- |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0049-group-anagrams) |
+| [0389-find-the-difference](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## Linked List
 |  |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0049-group-anagrams) |
+| [0389-find-the-difference](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0389-find-the-difference) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -92,4 +95,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0643-maximum-average-subarray-i) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
