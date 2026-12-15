@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0049-group-anagrams) |
+| [0205-isomorphic-strings](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0389-find-the-difference](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 ## Linked List
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0049-group-anagrams) |
+| [0205-isomorphic-strings](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0389-find-the-difference](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0389-find-the-difference) |
 ## Bracket Sequences
 |  |
