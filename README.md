@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0145-binary-tree-postorder-traversal](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0394-decode-string](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0739-daily-temperatures) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0002-add-two-numbers) |
+| [0394-decode-string](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0394-decode-string) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0389-find-the-difference](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0394-decode-string) |
 | [0451-sort-characters-by-frequency](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0844-backspace-string-compare](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kavzzz65007-bot/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
