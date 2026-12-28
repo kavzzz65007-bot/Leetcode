@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0389-find-the-difference](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0389-find-the-difference) |
 | [0451-sort-characters-by-frequency](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0451-sort-characters-by-frequency) |
@@ -171,4 +173,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/kavzzz65007-bot/Leetcode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
