@@ -1,13 +1,12 @@
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
         seen = {}
-        
-        for num in range(len(nums)):
-            current = nums[num]
-            complement = target - current
+        for i in range(len(nums)):
+            current = nums[i]
+            complement = target - current 
 
-            if complement in seen:
-                return [seen[complement],num]
-            else:
-                seen[current] = num
-            
+            if complement in seen :
+                return (seen[complement] , i)
+
+            else :
+                seen[current] = i
